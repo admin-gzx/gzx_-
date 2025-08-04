@@ -1,0 +1,8 @@
+定义了目标主机和端口的列表MACHINE_HOST_PORT_ARRAY
+包含send_post_request函数，用于向单个主机和端口发送 POST 请求
+在主函数中遍历所有主机和端口，发送请求体 "celer" 参数为turn的 POST 请求到每个地址的/queue路径
+添加了错误处理，能够捕获并显示请求过程中可能出现的异常
+记录并显示成功和失败的请求数量统计
+请求之间添加了短暂延迟，避免对服务器造成过大压力
+使用前请确保安装了 requests 库，如果没有安装，可以使用以下命令安装：
+pip install requests

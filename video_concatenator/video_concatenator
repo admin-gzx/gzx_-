@@ -1,0 +1,24 @@
+父文件夹/
+├─ 视频子文件夹1/
+├─ 视频子文件夹2/
+├─ 视频子文件夹3/
+├─ 视频子文件夹4/
+└─ audio/
+   ├─ 音频子文件夹1/
+   │  ├─ file1.mov
+   │  ├─ file1.mp3
+   │  └─ file1.srt
+   ├─ 音频子文件夹2/
+   │  ├─ file2.mov
+   │  ├─ file2.mp3
+   │  └─ file2.srt
+   └─ ...
+
+找到代码中的这两行：
+
+parent_dir = "/path/to/your/parent/folder"  # 包含4个子文件夹的父文件夹路径
+output_dir = "/path/to/your/output/folder"  # 拼接后视频的保存路径
+
+将路径修改为您实际的文件夹路径：
+Windows 系统路径格式示例："D:\\我的视频\\父文件夹"（注意使用双反斜杠）
+macOS/Linux 系统路径格式示例："/Users/yourname/Videos/parent_folder"（使用正斜杠）
